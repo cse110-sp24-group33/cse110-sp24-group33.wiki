@@ -13,9 +13,6 @@
 <dt><a href="#renderCalendar">renderCalendar(month, year, datesContainer, monthYear)</a></dt>
 <dd><p>Renders a calendar for the specified month and year.</p>
 </dd>
-<dt><a href="#entryIsEmpty">entryIsEmpty(entry)</a> ⇒ <code>boolean</code></dt>
-<dd><p>Checks if an entry is empty (no stored content).</p>
-</dd>
 </dl>
 
 <a name="createRow"></a>
@@ -63,16 +60,4 @@ Renders a calendar for the specified month and year.
 | year | <code>number</code> | The year. |
 | datesContainer | <code>HTMLElement</code> | The container element to render the dates in. |
 | monthYear | <code>HTMLElement</code> | The element to display the month and year. |
-
-<a name="entryIsEmpty"></a>
-
-## entryIsEmpty(entry) ⇒ <code>boolean</code>
-Checks if an entry is empty (no stored content).
-
-**Kind**: global function  
-**Returns**: <code>boolean</code> - True if the entry is empty; otherwise, false.  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| entry | <code>object</code> | The entry object to check. |
 
