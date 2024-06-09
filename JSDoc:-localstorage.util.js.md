@@ -17,6 +17,12 @@ or initializes a new entry object with default values if no data is found.</p>
 <dt><a href="#entryIsEmpty">entryIsEmpty(entry)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if an entry is empty (no stored content).</p>
 </dd>
+<dt><a href="#addProject">addProject(project)</a></dt>
+<dd><p>Adds a project to local storage.</p>
+</dd>
+<dt><a href="#updateProjects">updateProjects(projects)</a></dt>
+<dd><p>Updates the projects in local storage.</p>
+</dd>
 </dl>
 
 <a name="updateTasks"></a>
@@ -79,4 +85,32 @@ Checks if an entry is empty (no stored content).
 | Param | Type | Description |
 | --- | --- | --- |
 | entry | <code>object</code> | The entry object to check. |
+
+<a name="addProject"></a>
+
+## addProject(project)
+Adds a project to local storage.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| project | <code>Object</code> | The project object to be added. |
+
+<a name="addProject..projects"></a>
+
+### addProject~projects : <code>Array.&lt;Object&gt;</code>
+projects - Array of project objects stored in local storage.
+
+**Kind**: inner constant of [<code>addProject</code>](#addProject)  
+<a name="updateProjects"></a>
+
+## updateProjects(projects)
+Updates the projects in local storage.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| projects | <code>Array.&lt;Object&gt;</code> | The updated array of project objects. |
 
